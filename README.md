@@ -23,6 +23,7 @@
 - `2026-05_NFDI-BB`: [NFDI Berlin-Brandenburg meeting May 2026](https://doi.org/10.25798/gmzb-cd87) on "Code execution in peer review for your favourite conference or journal with CODECHECK" published on Zenodo at <http://doi.org/10.5281/zenodo.20084769>
 - `2026-06_RSD-BB`: Presentation together with [DHtech Code Review WG](https://dhcodereview.github.io/) at the [First Research Software Day Berlin & Brandenburg](https://forschungssoftware.info/RSdays/2026/Berlin/) on "How to create better code for better research", published on Zenodo at <https://doi.org/10.5281/zenodo.20733522>
 - `2026-10_IPIN`: Presentation by Daniel at IPIN 2026 on "Computational Reproducibility Review for Community Conferences with CODECHECK" (2026-10-07). [Slides](https://t1p.de/ipin-check), [PDF](2026-10_IPIN/Computational%20Reproducibility%20Review%20for%20Community%20Conferences%20with%20CODECHECK%20_%20Daniel%20N%C3%BCst%20%40%20IPIN%202026%20_%202026-10-07.pdf)
+- Presentation "Reproducible workflows in scholarly communication with CODECHECK" by Daniel at [DIW](https://www.diw.de/en)'s [SOEP](https://www.diw.de/en/diw_01.c.615551.en/research_infrastructure__socio-economic_panel__soep.html) [Brown Bag Seminar](https://www.diw.de/en/diw_01.c.1022178.en/events/reproducible_workflows_in_scholarly_communication_with_codecheck.html) (2026-12-16). [Slides](https://docs.google.com/presentation/d/1wmL42MhIzwv65Fs76y_ujvLY6NlAWlBeWTnd3g6BIqI/edit?usp=sharing)
 
 These slides are archived regularly on Zenodo:
 
